@@ -1,0 +1,23 @@
+# 本地数据与登录凭据（绝不提交）
+data/
+downloads/
+.tmp/
+*.log
+
+# 本地运行时（体积较大，通过 Releases 或按 README 自行准备）
+runtime/
+.venv/
+.pydeps/
+wheels-cache/
+
+# Python 缓存
+__pycache__/
+*.py[cod]
+
+# 编辑器 / 系统文件
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+*.lnk
