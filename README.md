@@ -1,4 +1,4 @@
-# TubeFetch · 本地视频下载器
+# TubeFetch · 本地视频下载器 (用于油管等流媒体视频下载)
 
 TubeFetch 是一个独立的 Windows 桌面视频下载工具，直接基于开源引擎 [yt-dlp](https://github.com/yt-dlp/yt-dlp) 实现下载、转码、字幕、登录会话与反机器人链路。
 完整运行包会连同 Python 运行时、Node.js、FFmpeg、yt-dlp 及 PO Token 服务一起打包，**无需另外安装 Python、Node.js 或 ffmpeg**。
