@@ -1,6 +1,6 @@
 # TubeFetch · 本地视频下载器
 
-TubeFetch 是一个独立的 Windows 桌面视频下载工具，为本机 CR TubeGet 的替代方案而编写。它不修改、不破解 CR TubeGet 的注册逻辑，而是直接基于开源引擎 [yt-dlp](https://github.com/yt-dlp/yt-dlp) 实现下载、转码、字幕、登录会话与反机器人链路。
+TubeFetch 是一个独立的 Windows 桌面视频下载工具，直接基于开源引擎 [yt-dlp](https://github.com/yt-dlp/yt-dlp) 实现下载、转码、字幕、登录会话与反机器人链路。
 完整运行包会连同 Python 运行时、Node.js、FFmpeg、yt-dlp 及 PO Token 服务一起打包，**无需另外安装 Python、Node.js 或 ffmpeg**。
 
 > **GitHub 仓库说明**：本仓库只提交源码、文档和启动器。`runtime/`（Python / Node.js / FFmpeg / 依赖服务）、`data/`（Cookie、浏览器资料、日志等本机数据）和 `downloads/`（已下载视频）已通过 `.gitignore` 排除，不会进入 Git。如果要直接双击运行，请将包含 `runtime/` 的完整目录压缩后上传到 GitHub Releases；不要将 `runtime/`、`data/` 或 `downloads/` 提交到仓库。从源码运行见文末「开发说明」。
@@ -101,9 +101,6 @@ TubeFetch 会自动检测浏览器是否能真正打开页面，并在普通模�
 
 **下载的文件在哪里？**
 默认在 `downloads` 子目录，可在设置中更换。已完成页面可以打开文件、打开所在文件夹、转换格式或移除记录（移除记录不会删除磁盘文件）。
-
-**会不会破解 CR TubeGet 的注册？**
-不会，也没有修改 CR TubeGet 的任何文件。本工具是独立程序，使用 yt-dlp 提供相同的下载能力；注册授权问题请自行联系 CR TubeGet 的正规购买渠道。
 
 **如何更新 yt-dlp？**
 TubeFetch 使用 `runtime/pydeps` 中的 yt-dlp。YouTube 接口变化时，可修改 `tools/install_runtime.py` 顶部 `PACKAGES` 中的 yt-dlp / yt-dlp-ejs 版本号后运行该脚本（需联网），或自行替换该目录（保持 `runtime` 目录结构）。升级前建议备份当前 `runtime` 文件夹。
